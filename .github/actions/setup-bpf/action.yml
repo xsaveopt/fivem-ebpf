@@ -5,11 +5,11 @@ inputs:
   bpftool-version:
     description: bpftool release tag to install
     required: false
-    default: v7.7.0
+    default: v7.8.1
   bpftool-sha256:
     description: sha256 of the bpftool amd64 release tarball
     required: false
-    default: 09150596f09356b0ff632dd7f9856e0ea86bf96b269e9bc94278d9a9432a268c
+    default: 112026bbdf48d0d00ccfc4926e59878d47943f97c197f959f110abe29c898ddc
 
 runs:
   using: composite
