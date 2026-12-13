@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-GO_VERSION=1.27.1
+GO_VERSION=1.27.5
 BPFTOOL_VERSION=v7.7.0
 
 export DEBIAN_FRONTEND=noninteractive
